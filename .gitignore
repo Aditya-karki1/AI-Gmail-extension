@@ -1,0 +1,16 @@
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# Node / Extensions
+node_modules/
+dist/
+.env
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
